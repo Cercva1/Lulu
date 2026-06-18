@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lulu — European Restaurant, Tbilisi</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Raleway:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="#" class="nav-logo"><span>Lulu</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li>
+          <a
+            href="https://lulu-1737709487.resos.com"
+            class="nav-cta"
+            target="_blank"
+            >Reserve a Table</a
+          >
+        </li>
+      </ul>
+      <div
+        class="nav-hamburger"
+        id="hamburger"
+        onclick="toggleMenu()"
+        aria-label="Menu"
+      >
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <span class="hero-eyebrow">Tbilisi · European Fine Dining</span>
+        <h1 class="hero-title">
+          Lulu
+          <em>Restaurant</em>
+        </h1>
+        <div class="hero-divider">
+          <div class="hero-divider-line"></div>
+          <div class="hero-divider-diamond"></div>
+          <div class="hero-divider-line"></div>
+        </div>
+        <p class="hero-desc">
+          An intimate European restaurant on Paliashvili Street where every dish
+          is crafted with precision, passion, and the finest seasonal
+          ingredients. Where dinner becomes a memory.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="https://lulu-1737709487.resos.com"
+            class="btn-primary"
+            target="_blank"
+            >Reserve a Table</a
+          >
+          <a href="https://wolt.com" class="btn-ghost" target="_blank"
+            >Order Delivery</a
+          >
+        </div>
+        <div class="hero-rating">
+          <div class="hero-rating-score">4.8</div>
+          <div>
+            <div class="hero-rating-stars">
+              <span class="star">★</span><span class="star">★</span
+              ><span class="star">★</span><span class="star">★</span
+              ><span class="star">★</span>
+            </div>
+            <div class="hero-rating-label">426 Google Reviews</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=85&auto=format&fit=crop"
+          alt="Lulu Restaurant signature dish"
+        />
+        <div class="hero-right-overlay">
+          <div class="hero-badge">Open now · Closes 12 am</div>
+          <div class="hero-dish-name">
+            Roastbeef with potato purée &amp; creamy spinach
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO BAR -->
+    <div class="info-bar">
+      <a
+        href="https://maps.google.com/?q=85+Zakaria+Paliashvili+Street+Tbilisi"
+        class="info-item"
+        target="_blank"
+      >
+        <span class="info-icon">📍</span>
+        85 Zakaria Paliashvili St, Tbilisi
+      </a>
+      <span class="info-item">
+        <span class="info-icon">🕐</span>
+        Open Daily · Closes 12 am
+      </span>
+      <span class="info-item">
+        <span class="info-icon">💳</span>
+        100 ₾+ per person
+      </span>
+      <a href="tel:+995575778494" class="info-item">
+        <span class="info-icon">📞</span>
+        +995 575 77 84 94
+      </a>
+      <span class="info-item">
+        <span class="info-icon">🍽</span>
+        Dine-in · Takeaway · Delivery
+      </span>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-text">
+        <span class="section-eyebrow">Our Story</span>
+        <h2 class="section-title">
+          A corner of <em>Europe</em><br />in Tbilisi
+        </h2>
+        <div class="section-divider">
+          <div class="section-divider-dot"></div>
+          <div
+            style="
+              flex: 1;
+              max-width: 32px;
+              height: 1px;
+              background: var(--gold);
+              opacity: 0.4;
+            "
+          ></div>
+        </div>
+        <p class="about-body">
+          Lulu is an intimate European restaurant where the art of cooking meets
+          warmth of genuine hospitality. Our kitchen brings together classic
+          European techniques and the best local Georgian produce, creating a
+          menu that surprises and satisfies in equal measure.
+        </p>
+        <p class="about-body">
+          From beef tartare to perfectly rested roast beef, from delicate pâté
+          to rich bone marrow — every plate reflects a deep respect for
+          ingredients and a commitment to excellence.
+        </p>
+        <div class="about-features">
+          <div class="feature-item">
+            <h4>Seasonal Menu</h4>
+            <p>Curated around the freshest ingredients</p>
+          </div>
+          <div class="feature-item">
+            <h4>Fine Wines</h4>
+            <p>Carefully selected European & Georgian cellar</p>
+          </div>
+          <div class="feature-item">
+            <h4>LGBTQ+ Friendly</h4>
+            <p>Everyone is welcome at our table</p>
+          </div>
+          <div class="feature-item">
+            <h4>Private Dining</h4>
+            <p>Contact us for group reservations</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <img
+          src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700&q=80&auto=format&fit=crop"
+          alt="Lulu restaurant interior"
+        />
+        <blockquote class="about-quote">
+          "Tender, perfectly cooked meat, silky purée and delicate spinach — a
+          combination worth coming back for."
+          <cite>— From the kitchen, March 2026</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+      <div class="menu-header">
+        <div>
+          <span class="section-eyebrow">What We Serve</span>
+          <h2 class="section-title">Our <em>Menu</em></h2>
+        </div>
+        <a
+          href="https://lulu-1737709487.resos.com"
+          class="btn-ghost"
+          style="
+            color: var(--crimson);
+            border-color: rgba(155, 28, 28, 0.3);
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 14px 28px;
+            display: inline-block;
+            transition: background 0.2s;
+          "
+          target="_blank"
+          onmouseover="this.style.background = 'var(--crimson-muted)'"
+          onmouseout="this.style.background = 'transparent'"
+          >Full Menu →</a
+        >
+      </div>
+
+      <div class="menu-tabs">
+        <button class="menu-tab active" onclick="switchTab('starters', this)">
+          Starters
+        </button>
+        <button class="menu-tab" onclick="switchTab('mains', this)">
+          Mains
+        </button>
+        <button class="menu-tab" onclick="switchTab('desserts', this)">
+          Desserts
+        </button>
+        <button class="menu-tab" onclick="switchTab('drinks', this)">
+          Drinks
+        </button>
+      </div>
+
+      <div class="menu-category active reveal" id="tab-starters">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Salmon Tartare</h3>
+            <p>
+              Freshly diced salmon with capers, shallots, and citrus dressing
+            </p>
+          </div>
+          <span class="menu-item-price">24 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Beef Tartare</h3>
+            <p>Hand-cut tenderloin with Dijon, cornichons and egg yolk</p>
+          </div>
+          <span class="menu-item-price">28 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Duck Pâté</h3>
+            <p>
+              Rustic pâté de campagne with pickled mustard seeds and brioche
+            </p>
+          </div>
+          <span class="menu-item-price">22 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Bone Marrow</h3>
+            <p>Roasted marrow bones, chimichurri, grilled sourdough</p>
+          </div>
+          <span class="menu-item-price">26 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Green Salad</h3>
+            <p>Seasonal leaves, garden herbs, white wine vinaigrette</p>
+          </div>
+          <span class="menu-item-price">16 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Burrata</h3>
+            <p>Creamy burrata with heritage tomato and basil oil</p>
+          </div>
+          <span class="menu-item-price">22 ₾</span>
+        </div>
+      </div>
+
+      <div class="menu-category" id="tab-mains">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Roast Beef</h3>
+            <p>Slow-roasted prime rib with potato purée and creamy spinach</p>
+          </div>
+          <span class="menu-item-price">68 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Sturgeon Steak</h3>
+            <p>
+              Grilled Caspian sturgeon, cauliflower purée, sake reduction, black
+              caviar
+            </p>
+          </div>
+          <span class="menu-item-price">75 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Ossobuco</h3>
+            <p>Braised veal shank with orzo and classic demi-glaze</p>
+          </div>
+          <span class="menu-item-price">72 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Risotto</h3>
+            <p>Seasonal mushroom risotto, aged Parmigiano, truffle oil</p>
+          </div>
+          <span class="menu-item-price">52 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Duck Confit</h3>
+            <p>Slow-cooked duck leg, Puy lentils, red wine jus</p>
+          </div>
+          <span class="menu-item-price">65 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Sea Bass</h3>
+            <p>Pan-seared fillet, fennel purée, saffron bisque</p>
+          </div>
+          <span class="menu-item-price">60 ₾</span>
+        </div>
+      </div>
+
+      <div class="menu-category" id="tab-desserts">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Crème Brûlée</h3>
+            <p>Classic vanilla custard with caramelized sugar crust</p>
+          </div>
+          <span class="menu-item-price">18 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Chocolate Fondant</h3>
+            <p>Warm dark chocolate, salted caramel ice cream</p>
+          </div>
+          <span class="menu-item-price">22 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Cheese Selection</h3>
+            <p>Three seasonal European cheeses, honey, walnuts, crackers</p>
+          </div>
+          <span class="menu-item-price">28 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Tarte Tatin</h3>
+            <p>Caramelized apple tart, crème fraîche</p>
+          </div>
+          <span class="menu-item-price">18 ₾</span>
+        </div>
+      </div>
+
+      <div class="menu-category" id="tab-drinks">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Martini</h3>
+            <p>Classic gin or vodka martini, your choice of dirty or dry</p>
+          </div>
+          <span class="menu-item-price">22 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Fresh Juices</h3>
+            <p>Seasonal pressed juices — orange, grapefruit, watermelon</p>
+          </div>
+          <span class="menu-item-price">12 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>House Wine</h3>
+            <p>Curated Georgian &amp; European selection, glass or bottle</p>
+          </div>
+          <span class="menu-item-price">from 18 ₾</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h3>Cocktail of the Day</h3>
+            <p>Ask your waiter for today's seasonal creation</p>
+          </div>
+          <span class="menu-item-price">24 ₾</span>
+        </div>
+      </div>
+
+      <p class="menu-note">
+        Prices are indicative. Full menu available on site or via resos.com ·
+        100 ₾+ per person average spend
+      </p>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+      <span class="section-eyebrow">Photography</span>
+      <h2 class="section-title">The <em>Lulu</em> Experience</h2>
+      <div class="section-divider">
+        <div class="section-divider-dot"></div>
+        <div
+          style="
+            flex: 1;
+            max-width: 32px;
+            height: 1px;
+            background: var(--gold);
+            opacity: 0.4;
+          "
+        ></div>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=700&q=80&auto=format&fit=crop"
+            alt="Signature dish"
+          />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&q=80&auto=format&fit=crop"
+            alt="Restaurant ambiance"
+          />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80&auto=format&fit=crop"
+            alt="Wine selection"
+          />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=500&q=80&auto=format&fit=crop"
+            alt="Dessert"
+          />
+          <div class="gallery-overlay"></div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500&q=80&auto=format&fit=crop"
+            alt="Interior"
+          />
+          <div class="gallery-overlay"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews-section" id="reviews">
+      <div class="reviews-header">
+        <div>
+          <span class="section-eyebrow">What Guests Say</span>
+          <h2 class="section-title">Voices from <em>our table</em></h2>
+          <div class="section-divider">
+            <div class="section-divider-dot"></div>
+            <div
+              style="
+                flex: 1;
+                max-width: 32px;
+                height: 1px;
+                background: var(--gold);
+                opacity: 0.4;
+              "
+            ></div>
+          </div>
+        </div>
+        <div class="reviews-score-block">
+          <div class="reviews-score">4.8</div>
+          <div class="reviews-score-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span
+            ><span>★</span>
+          </div>
+          <div class="reviews-count">426 reviews on Google Maps</div>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="review-author">
+            <div class="review-avatar">N</div>
+            <div>
+              <div class="review-author-name">Nina (tsertsvadzenina)</div>
+              <div class="review-author-meta">Local Guide · 57 reviews</div>
+            </div>
+          </div>
+          <div class="review-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span
+            ><span>★</span>
+          </div>
+          <p class="review-text">
+            "The food exceeded my expectations. The menu offered great variety
+            and the prices felt appropriate for the quality. A high-quality
+            restaurant with excellent service."
+          </p>
+        </div>
+        <div class="review-card reveal" style="transition-delay: 0.1s">
+          <div class="review-author">
+            <div class="review-avatar">F</div>
+            <div>
+              <div class="review-author-name">Firat Uzum</div>
+              <div class="review-author-meta">Local Guide · 13 reviews</div>
+            </div>
+          </div>
+          <div class="review-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span
+            ><span>★</span>
+          </div>
+          <p class="review-text">
+            "We heard good reviews before trying and the experience lived up to
+            them. The staff were friendly and polite, the roast beef and risotto
+            were truly wonderful."
+          </p>
+        </div>
+        <div class="review-card reveal" style="transition-delay: 0.2s">
+          <div class="review-author">
+            <div class="review-avatar">J</div>
+            <div>
+              <div class="review-author-name">J WW</div>
+              <div class="review-author-meta">
+                Local Guide · 127 reviews · 2,372 photos
+              </div>
+            </div>
+          </div>
+          <div class="review-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span
+            ><span>★</span>
+          </div>
+          <p class="review-text">
+            "Waitstaff was welcoming and spoke English. The sturgeon steak with
+            cauliflower purée and black caviar was outstanding. The Ossobuco
+            with orzo was equally memorable."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit-section" id="visit">
+      <div class="visit-text">
+        <span class="section-eyebrow">Find Us</span>
+        <h2 class="section-title" style="color: var(--white)">
+          Come <em style="color: rgba(255, 255, 255, 0.55)">visit</em><br />us
+        </h2>
+        <div
+          class="section-divider"
+          style="background: rgba(255, 255, 255, 0.2)"
+        ></div>
+        <p class="visit-body">
+          We are located on one of Tbilisi's most elegant streets, a short walk
+          from Vake Park. Reservations recommended, walk-ins welcome when
+          available.
+        </p>
+        <div class="visit-details">
+          <div class="visit-detail-item">
+            <div class="visit-detail-icon">📍</div>
+            <div>
+              <div class="visit-detail-label">Address</div>
+              <div class="visit-detail-value">
+                85 Zakaria Paliashvili Street, Tbilisi 0162
+              </div>
+            </div>
+          </div>
+          <div class="visit-detail-item">
+            <div class="visit-detail-icon">🕐</div>
+            <div>
+              <div class="visit-detail-label">Hours</div>
+              <div class="visit-detail-value">
+                Daily · Open until 12 midnight
+              </div>
+            </div>
+          </div>
+          <div class="visit-detail-item">
+            <div class="visit-detail-icon">📞</div>
+            <div>
+              <div class="visit-detail-label">Phone</div>
+              <div class="visit-detail-value">
+                <a
+                  href="tel:+995575778494"
+                  style="
+                    color: rgba(255, 255, 255, 0.85);
+                    text-decoration: none;
+                  "
+                  >+995 575 77 84 94</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="visit-detail-item">
+            <div class="visit-detail-icon">🌐</div>
+            <div>
+              <div class="visit-detail-label">Reservations</div>
+              <div class="visit-detail-value">
+                <a
+                  href="https://lulu-1737709487.resos.com"
+                  target="_blank"
+                  style="
+                    color: rgba(255, 255, 255, 0.85);
+                    text-decoration: underline;
+                    text-underline-offset: 3px;
+                  "
+                  >resos.com / lulu</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="visit-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2977.1234!2d44.7890!3d41.7090!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40440cd7f3e6c2bb%3A0x123456789!2s85+Paliashvili+Street%2C+Tbilisi!5e0!3m2!1sen!2sge!4v1"
+          title="Lulu Restaurant location"
+          allowfullscreen
+          loading="lazy"
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Lulu <em>Restaurant</em></div>
+          <span class="footer-brand-tagline"
+            >European Fine Dining · Tbilisi</span
+          >
+          <p class="footer-brand-desc">
+            European fine dining in the heart of Tbilisi. An intimate space for
+            memorable evenings, crafted with care.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#visit">Visit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Reserve</h4>
+          <ul>
+            <li>
+              <a href="https://lulu-1737709487.resos.com" target="_blank"
+                >Resos.com</a
+              >
+            </li>
+            <li>
+              <a href="https://wolt.com" target="_blank">Order on Wolt</a>
+            </li>
+            <li><a href="tel:+995575778494">Call Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><span>85 Paliashvili St</span></li>
+            <li><span>Tbilisi, 0162</span></li>
+            <li><a href="tel:+995575778494">575 77 84 94</a></li>
+            <li>
+              <a href="https://instagram.com" target="_blank">Instagram</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy"
+          >© 2025 Lulu Restaurant · Tbilisi, Georgia · All rights reserved</span
+        >
+        <div class="footer-social">
+          <a
+            href="https://instagram.com"
+            class="social-link"
+            target="_blank"
+            aria-label="Instagram"
+            >IG</a
+          >
+          <a
+            href="https://wolt.com"
+            class="social-link"
+            target="_blank"
+            aria-label="Wolt"
+            >W</a
+          >
+          <a
+            href="https://lulu-1737709487.resos.com"
+            class="social-link"
+            target="_blank"
+            aria-label="Reservations"
+            >R</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
